@@ -1,0 +1,30 @@
+
+{
+  "name": "moneywise-desktop",
+  "version": "1.0.0",
+  "description": "MoneyWise Desktop App",
+  "main": "main.js",
+  "scripts": {
+    "start": "electron .",
+    "dist": "electron-builder --win"
+  },
+  "devDependencies": {
+    "electron": "^39.0.0",
+    "electron-builder": "^26.0.0"
+  },
+  "build": {
+    "appId": "com.moneywise.desktop",
+    "productName": "MoneyWise",
+    "files": [
+      "index.html",
+      "script.js",
+      "style.css",
+      "main.js",
+      "assets/**/*"
+    ],
+    "win": {
+      "target": ["nsis", "portable"],
+      "artifactName": "MoneyWise-${version}-${arch}.${ext}"
+    }
+  }
+}
